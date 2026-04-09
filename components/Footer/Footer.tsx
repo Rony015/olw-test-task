@@ -56,37 +56,6 @@ export default function Footer(){
                                     </ul>
                                 </div>
                         </Col>
-                        {/* <Col xl={7} lg={8}>
-                            <div className="footer-info">
-                                <div className="widget-link">
-                                    <h5 className='f-title'>Company</h5>
-                                    <ul className='list-unstyled f-menu-link'>
-                                        <li><Link href='/'>About</Link></li>
-                                        <li><Link href='/'>Features</Link></li>
-                                        <li><Link href='/'>Works</Link></li>
-                                        <li><Link href='/'>Career</Link></li>
-                                    </ul>
-                                </div>
-                                <div className="widget-link">
-                                    <h5 className='f-title'>Help</h5>
-                                    <ul className='list-unstyled f-menu-link'>
-                                        <li><Link href='/'>Customer Support</Link></li>
-                                        <li><Link href='/'>Delivery Details</Link></li>
-                                        <li><Link href='/'>Terms & Conditions</Link></li>
-                                        <li><Link href='/'>Privacy Policy</Link></li>
-                                    </ul>
-                                </div>
-                                <div className="widget-link">
-                                    <h5 className='f-title'>Resources</h5>
-                                    <ul className='list-unstyled f-menu-link'>
-                                        <li><Link href='/'>Free eBooks</Link></li>
-                                        <li><Link href='/'>Development Tutorial</Link></li>
-                                        <li><Link href='/'>How to - Blog</Link></li>
-                                        <li><Link href='/'>Youtube Playlist</Link></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </Col> */}
                     </Row>
                 </Container>
             </div>
