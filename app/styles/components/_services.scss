@@ -1,0 +1,92 @@
+.service-section {
+  padding: 55px 0px;
+}
+
+.service-item {
+    border: 1px solid #FAC4D2;
+    border-radius: 13px;
+    padding: 38px 65px 30px 35px;
+    transition: all 0.2s linear;
+    height: 100%;
+    cursor: pointer;
+    @media (max-width: 1300px){
+        padding: 30px;
+    }
+    @media (max-width: 991px){
+        padding: 25px;
+    }
+    &:hover {
+        transform: translateY(-5px);
+        background: #fff;
+        border-color:#fff;
+        box-shadow: 0 4px 90px 0px rgba(215, 205, 207, 0.47);
+    }
+    .service-icon {
+        height: 96px;
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+    h4{
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 15px;
+        line-height: 1.3;
+        padding-inline-end: 30px;
+        @media (max-width: 1199px){
+            padding-inline-end: 0px;
+        }
+        @media (max-width: 991px){
+            padding-inline-end: 20px;
+        }
+        @media (max-width: 767px){
+            padding-inline-end: 0px;
+        }
+    }
+}
+.read-more{
+    font-weight: 500;
+    color: var(--hoverColor);
+    border: 1px solid var(--hoverColor);
+    border-radius: 45px;
+    padding: 8px 24px;
+    display: inline-block;
+    margin-top: 20px;
+    text-align: center;
+    &:hover{
+        background: var(--hoverColor);
+    }
+}
+.flip-text{
+    transition: all 0.3s ease;
+    span{
+        position: relative;
+        display: inline-block;
+        padding: 0;
+        line-height: 1.3;
+        transition: transform 0.4s;
+        transform-origin: 50% 0;
+        transform-style: preserve-3d;
+        transition: all 0.4s ease;
+        &:before{
+            left: 0;
+            top: 100%;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            content: attr(data-text);
+            transition: color 0.4s;
+            transform: rotateX(-90deg);
+            transform-origin: 50% 0;
+            text-align: center;
+        }
+    }
+    &:hover{
+        span{
+            transform: rotateX(90deg) translateY(-14px);
+            &:before{
+                color: #fff;
+            }
+        }
+    }
+}

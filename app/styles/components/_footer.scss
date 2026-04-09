@@ -1,0 +1,103 @@
+.footer-top{
+    padding: 90px 0px;
+    border-top: 1px solid #D6D6D6;
+    @media (max-width: 991px){
+        padding-bottom: 40px;
+    }
+    @media (max-width: 991px){
+        padding-top: 60px;
+        padding-bottom: 20px;
+    }
+    .footer-about-info{
+        padding-right: 100px;
+        @media (max-width: 1200px){
+            padding-right: 0;
+        }
+        @media (max-width: 991px){
+            margin-bottom: 25px;
+        }
+        .f-logo{
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        p{
+            line-height: 22px;
+            color: #52525B;
+            margin-bottom: 30px;
+        }
+        .f-social-link{
+            a{
+                font-size: 18px;
+                color: #27272A;
+                transition: all 0.2s linear;
+                &:not(:first-child){
+                    margin-left: 20px;
+                }
+                &:hover{
+                    color: var(--hoverColor);
+                }
+            }
+        }
+    }
+    .widget-link{
+        @media (max-width: 991px){
+            margin-bottom: 25px;
+        }
+        .f-title{
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 22px;
+            @media (max-width: 991px){
+                margin-bottom: 12px;
+            }
+        }
+        .f-menu-link{
+            margin-bottom: 0;
+            li{
+                &:not(:first-child){
+                    margin-top: 12px;
+                    @media (max-width: 991px){
+                        margin-top: 3px;
+                    }
+                }
+                a{
+                    color: #18181B;
+                    font-size: 14px;
+                    line-height: 28px;
+                    position: relative;
+                    transition: color 0.2s linear;
+                    @media (max-width: 1199px){
+                        font-size: 13px;
+                    }
+                    &:before{
+                        content: "";
+                        width: 0;
+                        height: 1px;
+                        background: var(--hoverColor);
+                        position: absolute;
+                        right: 0;
+                        bottom: 0;
+                        transition: width 0.2s linear;
+                    }
+                    &:hover{
+                        color: var(--hoverColor);
+                        &:before{
+                            left: 0;
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+.footer-bottom{
+    background: #230B41;
+    padding: 23px 0px;
+    p{
+        font-size: 14px;
+        line-height: 22px;
+        color: #fff;
+        margin-bottom: 0;
+    }
+}

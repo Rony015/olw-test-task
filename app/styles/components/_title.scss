@@ -1,0 +1,19 @@
+.section-title{
+    h2{
+        font-size: 32px;
+        font-weight: 700;
+        overflow: hidden;
+    }
+    .word {
+        display: inline-block;
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    .highlight {
+        color: var(--hoverColor);
+    }
+    p{
+        max-width: 740px;
+        margin: 0 auto;
+    }
+}
