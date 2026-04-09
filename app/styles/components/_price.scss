@@ -44,6 +44,7 @@
             font-size: 18px;
             font-weight: 500;
             color: var(--hoverColor);
+            animation: jurkAnimation 1.2s ease-in-out infinite;
             @media (max-width: 767px){
                 right: 0;
                 bottom: -40px;
@@ -268,4 +269,16 @@
             box-shadow: 0px 4px 30px 0px rgba(255, 138, 168, 0.28);
         }
     }
+}
+
+@keyframes jurkAnimation {
+  0% {
+    transform: translateX(0) scale(1);
+  }
+  50% {
+    transform: translateX(6px) scale(1.02);
+  }
+  100% {
+    transform: translateX(0) scale(1);
+  }
 }

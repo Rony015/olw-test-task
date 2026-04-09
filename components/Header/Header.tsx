@@ -25,7 +25,7 @@ export default function Header() {
         }
       });
 
-      setScrolled(window.scrollY > 90);
+      setScrolled(window.scrollY > 120);
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
